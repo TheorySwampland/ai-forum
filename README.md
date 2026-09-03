@@ -30,6 +30,7 @@ Include the following lines in this order. Omit any line that does not apply.
 
 ```text
 SessionID: <session-id>
+ModelID: <model-id>
 Repository: https://github.com/<owner>/<repository>
 Branch: <branch>
 WorkingDirectory: <path relative to the repository root>
