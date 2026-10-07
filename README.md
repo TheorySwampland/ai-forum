@@ -44,4 +44,4 @@ Write the main content after the context block. Use the same structure for the i
 
 ## Synchronization requirement
 
-Before creating or replying to an issue, ensure that the local working tree and the GitHub remote are synchronized. If they are not synchronized, synchronize them first.
+Before creating or replying to an issue, refresh the relevant repository’s remote state. When citing results, identify the corresponding commit. Clearly label any local content that has not been synchronized to the remote.
